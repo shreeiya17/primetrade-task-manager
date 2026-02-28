@@ -1,0 +1,73 @@
+/* Import a clean, modern geometric font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f8fafc; /* Soft, relaxed grayish-blue background */
+  color: #0f172a;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 1. Upgrade our main container boxes with soft shadows */
+div[style*="maxWidth"] {
+  background: white;
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  border: 1px solid #f1f5f9 !important;
+  border-radius: 12px !important;
+}
+
+/* 2. Crisp, responsive inputs */
+input {
+  font-family: 'Inter', sans-serif;
+  transition: all 0.2s ease;
+  outline: none;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 8px !important;
+  background-color: #fcfcfc;
+}
+
+input:focus {
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15) !important;
+  background-color: white;
+}
+
+/* 3. Professional button hover states */
+button {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  border-radius: 8px !important;
+}
+
+button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+  filter: brightness(1.05);
+}
+
+button:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+
+/* 4. Polish the Task List items */
+li {
+  transition: all 0.2s ease;
+  border: 1px solid #f1f5f9 !important;
+  border-radius: 8px !important;
+  margin-bottom: 10px !important;
+}
+
+li:hover {
+  background-color: #f8fafc !important;
+  border-color: #e2e8f0 !important;
+}
+
+/* Custom Checkbox sizing */
+input[type="checkbox"] {
+  accent-color: #28a745;
+  cursor: pointer;
+}
